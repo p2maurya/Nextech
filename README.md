@@ -46,6 +46,8 @@ Cost = Units × Tariff + Fixed Charges
 ---
 
 ### 🔮 Prediction System
+live link https://smart-energy-home-advisor.vercel.app/
+
 
 * Uses **Linear Regression (y = mx + b)**
 * Predicts next month electricity bill
